@@ -11,7 +11,7 @@ target="https://github.com/subframe7536/maple-font/releases/latest/download/Mapl
 (
     cd ~/.local/share/fonts/MapleMono-NF-CN || exit 1
     echo '[INFO] Downloading MapleMono-NF-CN...'
-    curl -fsSL -o MapleMono-NF-CN.zip "$target" || exit 1
+    curl -fSL -o MapleMono-NF-CN.zip "$target" || exit 1
     echo '[INFO] Deflating MapleMono-NF-CN.zip...'
     unzip -oqq MapleMono-NF-CN.zip
 )
